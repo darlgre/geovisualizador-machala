@@ -1,0 +1,1 @@
+var json_Zonabajo45msinsuperficiesegnelMDE_6 = {"type":"FeatureCollection","name":"Zonabajo45msinsuperficiesegnelMDE_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"xy_coordinate_resolution":1e-06,"features":[]}
